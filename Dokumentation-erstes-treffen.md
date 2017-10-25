@@ -35,7 +35,7 @@ Carmine: SE
 | Fehlerquote bei Modultests      | 0% | 0%          |
 | Durchschnittliche Modulgröße      | 150|   50-500|
 | Durchschnittliche Parameteranzahl | 2      |   0-5         |
-| Zeilenabdeckung in Modultests | 90%      |   60-100%         |
+| Zeilenabdeckung in Modultests | 90%      |   50-100%         |
 
 ## Planung Iteration1:
 ### User Story 1: Spalten - PKB soll drei bis vier Spalten haben, die der Nutzer frei benennen kann
