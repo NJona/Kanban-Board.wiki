@@ -33,7 +33,7 @@ Carmine: SE
 | Metrik        | Referenzwert  | Toleranzbereich|
 | ------------- |:-------------:| -----:         |
 | Fehlerquote bei Modultests      | 0% | 0%          |
-| Durchschnittliche Modulgröße      | 150|   50-500|
+| Durchschnittliche Modulgröße      | 150|   30-500|
 | Durchschnittliche Parameteranzahl | 2      |   0-5         |
 | Zeilenabdeckung in Modultests | 90%      |   50-100%         |
 
