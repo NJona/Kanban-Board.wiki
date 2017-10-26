@@ -1,1 +1,0 @@
-![ModelStructure](https://github.com/NJona/Kanban-Board/blob/development/Documentation/ModelStructure.jpg)
