@@ -54,17 +54,17 @@ Unterbrochen durch neue Kundenanforderungen:
 
 Gesamtfortschritt am Ende: 44,2%
 
-# Iteration 5: (09.11.2017 -)
+# Iteration 5: (09.11.2017 - 23.11.2017)
 
 - Zettel editierbar implementieren
 - Kategorien implementieren
+- Work in Progress implementieren
 
 Gesamtfortschritt am Ende:
 
 # Iteration 6:
 
 - Drag and Drop implementieren
-- Work in Progress implementieren
 - Keine Wiedervorlage implementieren
 
 Gesamtfortschritt am Ende:
