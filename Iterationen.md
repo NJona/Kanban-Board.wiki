@@ -62,16 +62,17 @@ Gesamtfortschritt am Ende: 44,2%
 
 Gesamtfortschritt am Ende:
 
-# Iteration 6:
+# Iteration 6 (24.11.2017 - 30.11.2017):
 
 - Drag and Drop implementieren
 - Keine Wiedervorlage implementieren
 
 Gesamtfortschritt am Ende:
 
-# Iteration 7:
+# Iteration 7 (30.11.2017 - 06.12.2017):
 
 - Zeiten implementieren
 - History implementieren
+- Statistiken implementieren
 
 Gesamtfortschritt am Ende:
