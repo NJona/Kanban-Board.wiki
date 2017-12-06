@@ -60,14 +60,14 @@ Gesamtfortschritt am Ende: 44,2%
 - Kategorien implementieren
 - Work in Progress implementieren
 
-Gesamtfortschritt am Ende:
+Gesamtfortschritt am Ende: 59,6%
 
 # Iteration 6 (24.11.2017 - 30.11.2017):
 
 - Drag and Drop implementieren
 - Keine Wiedervorlage implementieren
 
-Gesamtfortschritt am Ende:
+Gesamtfortschritt am Ende: 72,34%
 
 # Iteration 7 (30.11.2017 - 06.12.2017):
 
@@ -75,4 +75,4 @@ Gesamtfortschritt am Ende:
 - History implementieren
 - Statistiken implementieren
 
-Gesamtfortschritt am Ende:
+Gesamtfortschritt am Ende: 100%
