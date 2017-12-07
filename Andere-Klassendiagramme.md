@@ -1,0 +1,1 @@
+Alle anderen Klassendiagramme (auch das des komplettem Programms) können sich im Eclipse Workspace im Package uml angeschaut werden
